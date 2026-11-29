@@ -1,22 +1,22 @@
 {
-  "updated": "2026-11-29T17:07:02.357161",
+  "updated": "2026-11-29T22:47:28.146531",
   "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 1,
+    "espn_fc": 1,
+    "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "50394592440d",
-      "title": "Will Wilkinson's story lead to a sixth World Cup? ",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 29 Nov 2026 04:32:31 GMT",
-      "source": "BBC Sport Football",
+      "id": "aa7229e51f2c",
+      "title": "The USWNT is going to the World Cup. Now the real work begins",
+      "url": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
+      "published_at": "Sun, 29 Nov 2026 12:10:41 EST",
+      "source": "ESPN FC",
       "language": "en",
-      "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup. "
+      "summary": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part."
     }
   ]
 }
