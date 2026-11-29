@@ -1,12 +1,22 @@
 {
-  "updated": "2026-11-29T07:45:35.872101",
-  "total_articles": 0,
+  "updated": "2026-11-29T17:07:02.357161",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
+    "bbc_sport": 1,
     "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "50394592440d",
+      "title": "Will Wilkinson's story lead to a sixth World Cup? ",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sun, 29 Nov 2026 04:32:31 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup. "
+    }
+  ]
 }
