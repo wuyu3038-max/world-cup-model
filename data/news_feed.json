@@ -1,22 +1,49 @@
 {
-  "updated": "2026-11-30T08:46:49.580224",
-  "total_articles": 1,
+  "updated": "2026-11-30T21:37:42.824949",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 1,
-    "bbc_sport": 0,
-    "sky_sports": 0,
+    "espn_fc": 0,
+    "bbc_sport": 2,
+    "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "aa7229e51f2c",
-      "title": "The USWNT is going to the World Cup. Now the real work begins",
-      "url": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
-      "published_at": "Sun, 29 Nov 2026 18:10:28 EST",
-      "source": "ESPN FC",
+      "id": "ef0566dd0de7",
+      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Mon, 30 Nov 2026 16:42:14 GMT",
+      "source": "BBC Sport Football",
       "language": "en",
-      "summary": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part."
+      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss."
+    },
+    {
+      "id": "30ed23613891",
+      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Mon, 30 Nov 2026 17:54:33 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC."
+    },
+    {
+      "id": "55fb76199f29",
+      "title": "Coventry latest: Yirenkyi closing in on return to squad",
+      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published_at": "Sat, 28 Nov 2026 18:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    },
+    {
+      "id": "6fcee20999a8",
+      "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
+      "url": "https://www.skysports.com/football/news/12040/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+      "published_at": "Mon, 30 Nov 2026 20:50:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine."
     }
   ]
 }
