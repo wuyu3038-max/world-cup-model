@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T07:08:54.958108",
-  "total_articles": 5,
+  "updated": "2026-12-01T16:19:26.084694",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 3,
+    "bbc_sport": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -17,42 +17,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway. "
-    },
-    {
-      "id": "30ed23613891",
-      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 30 Nov 2026 17:54:33 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC."
-    },
-    {
-      "id": "f41f4dd3b2b3",
-      "title": "West Ham latest: Bowen injury latest",
-      "url": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
-      "published_at": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "55fb76199f29",
-      "title": "Coventry latest: Yirenkyi closing in on return to squad",
-      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published_at": "Sat, 28 Nov 2026 18:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "6fcee20999a8",
-      "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
-      "url": "https://www.skysports.com/football/news/12040/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
-      "published_at": "Mon, 30 Nov 2026 20:50:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine."
     }
   ]
 }
