@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:37:41.496622",
+  "updated": "2026-12-01T07:08:53.925897",
   "source": "reference_odds",
   "matches": {
     "Mexico_vs_South Africa": {
@@ -180,5 +180,5 @@
     }
   },
   "api_error": "No API key. Set ODDS_API_KEY env var or sign up at the-odds-api.com",
-  "refresh_count": 596
+  "refresh_count": 597
 }

@@ -1,22 +1,22 @@
 {
-  "updated": "2026-11-30T21:37:42.824949",
-  "total_articles": 4,
+  "updated": "2026-12-01T07:08:54.958108",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 2,
-    "sky_sports": 2,
+    "sky_sports": 3,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "ef0566dd0de7",
-      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 30 Nov 2026 16:42:14 GMT",
+      "id": "fd6d981f48c9",
+      "title": "Can Wales shock Grainger in World Cup play-off? ",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 04:29:25 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss."
+      "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway. "
     },
     {
       "id": "30ed23613891",
@@ -26,6 +26,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC."
+    },
+    {
+      "id": "f41f4dd3b2b3",
+      "title": "West Ham latest: Bowen injury latest",
+      "url": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
+      "published_at": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
     },
     {
       "id": "55fb76199f29",
