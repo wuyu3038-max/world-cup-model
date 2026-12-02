@@ -1,22 +1,58 @@
 {
-  "updated": "2026-12-01T16:19:26.084694",
-  "total_articles": 1,
+  "updated": "2026-12-02T06:02:40.199628",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 0,
+    "bbc_sport": 3,
+    "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "fd6d981f48c9",
-      "title": "Can Wales shock Grainger in World Cup play-off? ",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 04:29:25 GMT",
+      "id": "52654ee34d3f",
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 21:38:17 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway. "
+      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final."
+    },
+    {
+      "id": "9cc73814d01d",
+      "title": "Bullish Wilkinson says Wales can still reach World Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 22:35:45 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg."
+    },
+    {
+      "id": "e9adbe88a8f2",
+      "title": "Norway comeback sinks Wales in World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 21:39:47 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff."
+    },
+    {
+      "id": "e40cf270d829",
+      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
+      "url": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+      "published_at": "Tue, 01 Dec 2026 22:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium."
+    },
+    {
+      "id": "f4c0f658b777",
+      "title": "England take control of World Cup destiny with dominant Ukraine win",
+      "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
+      "published_at": "Tue, 01 Dec 2026 19:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie. "
     }
   ]
 }
