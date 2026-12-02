@@ -1,14 +1,59 @@
 {
-  "updated": "2026-12-02T06:02:40.199628",
-  "total_articles": 5,
+  "updated": "2026-12-02T14:00:38.954765",
+  "total_articles": 10,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 3,
-    "sky_sports": 2,
+    "espn_fc": 5,
+    "bbc_sport": 4,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "21fd9e37d56b",
+      "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+      "url": "https://www.espn.com/soccer/story/_/id/50660121/uswnt-shock-loss-jamaica-womens-world-cup-radically-shifted-hopes",
+      "published_at": "Wed, 2 Dec 2026 01:02:33 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
+    },
+    {
+      "id": "37ae2640417c",
+      "title": "Messi named in 2026 MLS Best XI for third consecutive year",
+      "url": "https://www.espn.com/soccer/story/_/id/50662265/lionel-messi-mls-best-xi-2026",
+      "published_at": "Wed, 2 Dec 2026 06:57:33 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Inter Miami captain Lionel Messi was named in the 2026 MLS Best XI for the third consecutive year."
+    },
+    {
+      "id": "910eb01a8178",
+      "title": "Report: Women's World Cup in Brazil sells 450K tickets in opening wave",
+      "url": "https://www.espn.com/soccer/story/_/id/50657484/brazil-women-world-cup-sells-450k-tickets-early-hours",
+      "published_at": "Wed, 2 Dec 2026 06:57:33 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Fans from 94 nations bought 450,000 tickets for the 2027 Women's World Cup in Brazil within hours of sales opening, according to The Associated Press."
+    },
+    {
+      "id": "8fc4e6b432e0",
+      "title": "Squad market value: Manchester United are Europe's most underperforming team",
+      "url": "https://www.espn.com/soccer/story/_/id/50661820/transfer-squad-market-value-manchester-united-worst-europe",
+      "published_at": "Wed, 2 Dec 2026 04:30:18 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "When it comes to identifying Europe's most underperforming team according to their transfer market value in 2026-27, Man United are currently in a class of their own."
+    },
+    {
+      "id": "9e7ff945638b",
+      "title": "Tombides' legacy lives on at U17 World Cup: 'Getting checked is a sign of strength'",
+      "url": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
+      "published_at": "Wed, 2 Dec 2026 03:13:24 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death."
+    },
     {
       "id": "52654ee34d3f",
       "title": "Have England made most of lengthy World Cup qualification?",
@@ -19,13 +64,13 @@
       "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final."
     },
     {
-      "id": "9cc73814d01d",
-      "title": "Bullish Wilkinson says Wales can still reach World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 22:35:45 GMT",
+      "id": "cf103e3bc18d",
+      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
+      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 22:21:46 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg."
+      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden."
     },
     {
       "id": "e9adbe88a8f2",
@@ -37,6 +82,15 @@
       "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff."
     },
     {
+      "id": "9cc73814d01d",
+      "title": "Bullish Wilkinson says Wales can still reach World Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 01 Dec 2026 22:35:45 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg."
+    },
+    {
       "id": "e40cf270d829",
       "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
       "url": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
@@ -44,15 +98,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium."
-    },
-    {
-      "id": "f4c0f658b777",
-      "title": "England take control of World Cup destiny with dominant Ukraine win",
-      "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
-      "published_at": "Tue, 01 Dec 2026 19:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie. "
     }
   ]
 }
