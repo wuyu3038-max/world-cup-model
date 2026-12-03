@@ -1,49 +1,12 @@
 {
-  "updated": "2026-12-02T21:46:24.341972",
-  "total_articles": 4,
+  "updated": "2026-12-03T10:33:38.479781",
+  "total_articles": 0,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 4,
+    "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": [
-    {
-      "id": "cf103e3bc18d",
-      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
-      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 22:21:46 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden."
-    },
-    {
-      "id": "e9adbe88a8f2",
-      "title": "Norway comeback sinks Wales in World Cup play-off",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 21:39:47 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff."
-    },
-    {
-      "id": "52654ee34d3f",
-      "title": "Have England made most of lengthy World Cup qualification?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 21:38:17 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final."
-    },
-    {
-      "id": "9cc73814d01d",
-      "title": "Bullish Wilkinson says Wales can still reach World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 01 Dec 2026 22:35:45 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg."
-    }
-  ]
+  "articles": []
 }
