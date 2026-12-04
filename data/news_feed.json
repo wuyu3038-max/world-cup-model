@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T17:18:49.615214",
-  "total_articles": 4,
+  "updated": "2026-12-04T23:26:14.025965",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 2,
+    "bbc_sport": 1,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
@@ -19,15 +19,6 @@
       "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history."
     },
     {
-      "id": "5a69460f7521",
-      "title": "Hunger of young squad key to Rangers' success - McInnes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Fri, 04 Dec 2026 12:21:17 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Manager Derek McInnes believes the hunger in his young squad has propelled Rangers to their 16-match unbeaten run."
-    },
-    {
       "id": "da24fb633bd3",
       "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
       "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -35,15 +26,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": ""
-    },
-    {
-      "id": "0aeb6d238651",
-      "title": "Bavuma and Ngidi back in South Africa Test squad for England series",
-      "url": "https://www.skysports.com/cricket/news/12040/13619926/south-africa-vs-england-temba-bavuma-and-lungi-ngidi-back-in-proteas-test-squad-for-three-match-series",
-      "published_at": "Fri, 04 Dec 2026 12:30:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "South Africa captain Temba Bavuma and &#8204;pace bowler Lungi Ngidi return from injury to the Test squad &#8204;for the upcoming three-match series against England, with the Proteas announcing a 16-p"
     }
   ]
 }

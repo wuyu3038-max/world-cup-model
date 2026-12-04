@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2026-12-04T17:18:49.665473",
+    "last_updated": "2026-12-04T23:26:14.075880",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,17 +780,5 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": [
-    {
-      "title": "Bavuma and Ngidi back in South Africa Test squad for England series",
-      "nations": [
-        "England",
-        "South Africa"
-      ],
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/cricket/news/12040/13619926/south-africa-vs-england-temba-bavuma-and-lungi-ngidi-back-in-proteas-test-squad-for-three-match-series",
-      "summary": "South Africa captain Temba Bavuma and &#8204;pace bowler Lungi Ngidi return from injury to the Test squad &#8204;for the upcoming three-match series against England, with the Proteas announcing a 16-p",
-      "published": "Fri, 04 Dec 2026 12:30:00 GMT"
-    }
-  ]
+  "_news_injury_alerts": []
 }
