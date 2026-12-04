@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2026-12-03T18:21:40.925330",
+    "last_updated": "2026-12-04T01:16:14.113338",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,19 +780,5 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": [
-    {
-      "title": "Contrasting fortunes for Six Nations sides as Rugby World Cup comes into focus",
-      "nations": [
-        "France",
-        "England",
-        "Scotland",
-        "Australia"
-      ],
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13619114/rugby-world-cup-2027-how-do-six-nations-teams-compare-with-southern-hemisphere-rivals",
-      "summary": "The 2027 Rugby World Cup in Australia kicks off in just under 10 months. Coming out of November's Nations Championship conclusion, how are the likes of England, Ireland, Scotland, Wales and France sha",
-      "published": "Wed, 02 Dec 2026 11:30:00 GMT"
-    }
-  ]
+  "_news_injury_alerts": []
 }

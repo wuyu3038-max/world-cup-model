@@ -1,32 +1,14 @@
 {
-  "updated": "2026-12-03T18:21:40.880566",
-  "total_articles": 8,
+  "updated": "2026-12-04T01:16:14.063729",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 2,
+    "espn_fc": 0,
     "bbc_sport": 2,
-    "sky_sports": 4,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
-    {
-      "id": "21fd9e37d56b",
-      "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
-      "url": "https://www.espn.com/soccer/story/_/id/50660121/uswnt-shock-loss-jamaica-womens-world-cup-radically-shifted-hopes",
-      "published_at": "Thu, 3 Dec 2026 03:53:30 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
-    },
-    {
-      "id": "9e7ff945638b",
-      "title": "Tombides' legacy lives on at U17 World Cup: 'Getting checked is a sign of strength'",
-      "url": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
-      "published_at": "Wed, 2 Dec 2026 03:13:24 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death."
-    },
     {
       "id": "c165fdd13663",
       "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
@@ -46,40 +28,13 @@
       "summary": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury. "
     },
     {
-      "id": "0841767a73cb",
-      "title": "Bournemouth latest: Rose gives Scott update after injury scare",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published_at": "Sun, 29 Nov 2026 17:20:00 GMT",
+      "id": "ee77bfe53619",
+      "title": "England tour of South Africa: Venues, dates and squads",
+      "url": "https://www.skysports.com/cricket/news/12040/13619744/england-cricket-tour-of-south-africa-venues-dates-and-squads-with-three-test-matches-and-three-one-day-internationals-live-on-sky-sports",
+      "published_at": "Thu, 03 Dec 2026 20:30:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "015253648376",
-      "title": "Contrasting fortunes for Six Nations sides as Rugby World Cup comes into focus",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13619114/rugby-world-cup-2027-how-do-six-nations-teams-compare-with-southern-hemisphere-rivals",
-      "published_at": "Wed, 02 Dec 2026 11:30:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "The 2027 Rugby World Cup in Australia kicks off in just under 10 months. Coming out of November's Nations Championship conclusion, how are the likes of England, Ireland, Scotland, Wales and France sha"
-    },
-    {
-      "id": "31350a58d84f",
-      "title": "Euro latest: Barcelona winger Yamal out until new year with hamstring injury",
-      "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "published_at": "Thu, 03 Dec 2026 13:54:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "87aef010b56a",
-      "title": "Ex-players call for FIFA votes in open letter to Infantino",
-      "url": "https://www.skysports.com/football/news/12040/13619561/didier-drogba-gary-lineker-and-alex-scott-among-ex-players-joining-the-players-council-asking-fifa-for-a-vote-in-football-decisions",
-      "published_at": "Thu, 03 Dec 2026 12:20:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Some of the world's most famous ex-footballers, headed by former Arsenal midfielder Mathieu Flamini, have come together to launch a new organisation to lobby FIFA for a voice and a vote in future foot"
+      "summary": "England continue their winter of cricket with three Test matches and as many one-day internationals in South Africa, live on Sky Sports from December 17 to January 15."
     }
   ]
 }
