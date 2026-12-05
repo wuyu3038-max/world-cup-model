@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T23:26:14.025965",
-  "total_articles": 2,
+  "updated": "2026-12-05T08:08:22.155611",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -17,15 +17,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history."
-    },
-    {
-      "id": "da24fb633bd3",
-      "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published_at": "Fri, 04 Dec 2026 14:56:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
     }
   ]
 }
