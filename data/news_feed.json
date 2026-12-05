@@ -1,22 +1,31 @@
 {
-  "updated": "2026-12-05T08:08:22.155611",
-  "total_articles": 1,
+  "updated": "2026-12-05T17:26:25.156083",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 1,
+    "espn_fc": 2,
+    "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "604eb2d9c1f1",
-      "title": "Wales ready to deliver in World Cup play-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Fri, 04 Dec 2026 16:19:28 GMT",
-      "source": "BBC Sport Football",
+      "id": "801c6a637bc2",
+      "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+      "url": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+      "published_at": "Sat, 5 Dec 2026 07:46:40 EST",
+      "source": "ESPN FC",
       "language": "en",
-      "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history."
+      "summary": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present."
+    },
+    {
+      "id": "21fd9e37d56b",
+      "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+      "url": "https://www.espn.com/soccer/story/_/id/50660121/uswnt-shock-loss-jamaica-womens-world-cup-radically-shifted-hopes",
+      "published_at": "Thu, 3 Dec 2026 03:53:30 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
     }
   ]
 }
