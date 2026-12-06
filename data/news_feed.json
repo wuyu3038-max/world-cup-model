@@ -1,40 +1,31 @@
 {
-  "updated": "2026-12-06T17:24:37.238523",
-  "total_articles": 3,
+  "updated": "2026-12-06T22:51:42.970892",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 3,
+    "bbc_sport": 2,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "c1627cac64e5",
-      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 06 Dec 2026 08:16:02 GMT",
+      "id": "bad5e99e2f1a",
+      "title": "O'Neill content with NI's Euro 2028 qualifying group",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sun, 06 Dec 2026 19:25:38 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off."
+      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal."
     },
     {
-      "id": "4ff23ce5bf52",
-      "title": "What does missing World Cup mean for women's football in Scotland?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 06 Dec 2026 11:31:32 GMT",
+      "id": "2cd6f6e71868",
+      "title": "Hallgrimsson pleased by four-team qualifying group",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sun, 06 Dec 2026 20:16:47 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup."
-    },
-    {
-      "id": "ee737bf5b14d",
-      "title": "All you need to know about 2027 Women's World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 06 Dec 2026 14:08:57 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup."
+      "summary": "Republic of Ireland manager Heimir Hallgrimsson said that a four-team group is what he wanted in Euro 2028 qualifying."
     }
   ]
 }
