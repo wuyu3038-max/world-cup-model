@@ -1,14 +1,41 @@
 {
-  "updated": "2026-12-07T08:40:45.018934",
-  "total_articles": 1,
+  "updated": "2026-12-07T22:04:01.002859",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
-    "sky_sports": 1,
+    "bbc_sport": 1,
+    "sky_sports": 3,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "1cbfa76153ae",
+      "title": "Pochettino criticises Premier League over Yoro injury",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Mon, 07 Dec 2026 15:56:57 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+    },
+    {
+      "id": "2ce0ec83bc1c",
+      "title": "Final F1 2026 team-mate head-to-heads scores",
+      "url": "https://www.skysports.com/f1/news/12040/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
+      "published_at": "Mon, 07 Dec 2026 17:47:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams."
+    },
+    {
+      "id": "219397dfa9c9",
+      "title": "Krack leaves Aston Martin after 2026 season finale",
+      "url": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "published_at": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    },
     {
       "id": "7d133d44ec42",
       "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
