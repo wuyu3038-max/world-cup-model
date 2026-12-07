@@ -1,31 +1,22 @@
 {
-  "updated": "2026-12-06T22:51:42.970892",
-  "total_articles": 2,
+  "updated": "2026-12-07T08:40:45.018934",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 0,
+    "bbc_sport": 0,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "bad5e99e2f1a",
-      "title": "O'Neill content with NI's Euro 2028 qualifying group",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 06 Dec 2026 19:25:38 GMT",
-      "source": "BBC Sport Football",
+      "id": "7d133d44ec42",
+      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
+      "url": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+      "published_at": "Mon, 07 Dec 2026 06:00:00 GMT",
+      "source": "Sky Sports Football",
       "language": "en",
-      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal."
-    },
-    {
-      "id": "2cd6f6e71868",
-      "title": "Hallgrimsson pleased by four-team qualifying group",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 06 Dec 2026 20:16:47 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Republic of Ireland manager Heimir Hallgrimsson said that a four-team group is what he wanted in Euro 2028 qualifying."
+      "summary": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion."
     }
   ]
 }
