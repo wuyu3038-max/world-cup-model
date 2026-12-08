@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2026-12-08T11:03:32.828693",
+    "last_updated": "2026-12-08T20:46:20.403488",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,16 +780,5 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": [
-    {
-      "title": "Pochettino criticises Premier League over Yoro injury",
-      "nations": [
-        "United States"
-      ],
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-      "published": "Mon, 07 Dec 2026 15:56:57 GMT"
-    }
-  ]
+  "_news_injury_alerts": []
 }

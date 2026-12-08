@@ -1,40 +1,58 @@
 {
-  "updated": "2026-12-08T11:03:32.777620",
-  "total_articles": 3,
+  "updated": "2026-12-08T20:46:20.357338",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 2,
+    "espn_fc": 3,
+    "bbc_sport": 1,
     "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "1cbfa76153ae",
-      "title": "Pochettino criticises Premier League over Yoro injury",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 07 Dec 2026 15:56:57 GMT",
-      "source": "BBC Sport Football",
+      "id": "af945a345d86",
+      "title": "📈 Ranking every Women's World Cup mascot",
+      "url": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+      "published_at": "Tue, 8 Dec 2026 15:26:48 EST",
+      "source": "ESPN FC",
       "language": "en",
-      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+      "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first."
     },
     {
-      "id": "9553039a5ca0",
-      "title": "Somali ref denied World Cup duty is given Conference League game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 07 Dec 2026 23:04:37 GMT",
-      "source": "BBC Sport Football",
+      "id": "f152b0c651c3",
+      "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+      "url": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+      "published_at": "Tue, 8 Dec 2026 03:46:45 EST",
+      "source": "ESPN FC",
       "language": "en",
-      "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football."
+      "summary": "Here's everything you need to know about Friday's draw, from seedings to what U.S. fans should be watching for."
     },
     {
-      "id": "af49308ad911",
-      "title": "Sky Sports F1's funniest moments of 2026!",
-      "url": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
-      "published_at": "Tue, 08 Dec 2026 06:00:00 GMT",
+      "id": "75734b82c7e8",
+      "title": "Every eliminated team: What worked and what didn't in 2026, what needs improving in 2027?",
+      "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
+      "published_at": "Tue, 8 Dec 2026 03:36:29 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "After every team is eliminated from postseason contention, we detail the best and worst of their seasons."
+    },
+    {
+      "id": "e98216fa4fb8",
+      "title": "Man Utd fan group rules out protest before Leipzig game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 08 Dec 2026 16:59:05 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership "
+    },
+    {
+      "id": "a67fe66eb115",
+      "title": "Lowry, Molinari name Ryder Cup heroes in 2027 Team Cup squads",
+      "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
+      "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "Watch Sky Sports F1's funniest moments of 2026!"
+      "summary": "Playing captains Shane Lowry and Francesco Molinari have announced their squads for the 2027 Team Cup, with European Ryder Cup heroes Tommy Fleetwood, Tyrrell Hatton and Viktor Hovland all set to feat"
     }
   ]
 }
