@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T22:04:01.002859",
+  "updated": "2026-12-08T05:18:09.384751",
   "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 3,
+    "bbc_sport": 2,
+    "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
@@ -17,6 +17,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+    },
+    {
+      "id": "9553039a5ca0",
+      "title": "Somali ref denied World Cup duty is given Conference League game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Mon, 07 Dec 2026 23:04:37 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football."
     },
     {
       "id": "2ce0ec83bc1c",
@@ -35,15 +44,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": ""
-    },
-    {
-      "id": "7d133d44ec42",
-      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
-      "url": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
-      "published_at": "Mon, 07 Dec 2026 06:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion."
     }
   ]
 }
