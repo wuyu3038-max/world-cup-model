@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T05:18:09.384751",
-  "total_articles": 4,
+  "updated": "2026-12-08T11:03:32.777620",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 2,
-    "sky_sports": 2,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
@@ -28,22 +28,13 @@
       "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football."
     },
     {
-      "id": "2ce0ec83bc1c",
-      "title": "Final F1 2026 team-mate head-to-heads scores",
-      "url": "https://www.skysports.com/f1/news/12040/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "published_at": "Mon, 07 Dec 2026 17:47:00 GMT",
+      "id": "af49308ad911",
+      "title": "Sky Sports F1's funniest moments of 2026!",
+      "url": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
+      "published_at": "Tue, 08 Dec 2026 06:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams."
-    },
-    {
-      "id": "219397dfa9c9",
-      "title": "Krack leaves Aston Martin after 2026 season finale",
-      "url": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "published_at": "Sun, 06 Dec 2026 10:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
+      "summary": "Watch Sky Sports F1's funniest moments of 2026!"
     }
   ]
 }
