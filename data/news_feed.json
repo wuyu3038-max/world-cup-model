@@ -1,22 +1,58 @@
 {
-  "updated": "2026-12-09T01:59:36.293894",
-  "total_articles": 1,
+  "updated": "2026-12-09T11:45:39.771708",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
+    "espn_fc": 4,
     "bbc_sport": 0,
     "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "a67fe66eb115",
-      "title": "Lowry, Molinari name Ryder Cup heroes in 2027 Team Cup squads",
-      "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
-      "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "id": "3941e01c3a63",
+      "title": "2027 Women's World Cup Power Rankings: USWNT doesn't have favorites tag",
+      "url": "https://www.espn.com/soccer/story/_/id/50722859/2027-women-world-cup-draw-power-rankings-uswnt",
+      "published_at": "Wed, 9 Dec 2026 03:01:56 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The 2027 Women's World Cup is a little over six months away. Ahead of Friday's draw, who are the contenders and who are the pretenders?"
+    },
+    {
+      "id": "f152b0c651c3",
+      "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+      "url": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+      "published_at": "Wed, 9 Dec 2026 03:07:06 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Here's everything you need to know about Friday's draw, from seedings to what U.S. fans should be watching for."
+    },
+    {
+      "id": "af945a345d86",
+      "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+      "url": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+      "published_at": "Wed, 9 Dec 2026 04:22:43 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first."
+    },
+    {
+      "id": "75734b82c7e8",
+      "title": "Every eliminated team: What worked and what didn't in 2026, what needs improving in 2027?",
+      "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
+      "published_at": "Wed, 9 Dec 2026 03:37:58 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "After every team is eliminated from postseason contention, we detail the best and worst of their seasons."
+    },
+    {
+      "id": "3fcb046da7dd",
+      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
+      "url": "https://www.skysports.com/f1/news/12040/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
+      "published_at": "Wed, 09 Dec 2026 06:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "Playing captains Shane Lowry and Francesco Molinari have announced their squads for the 2027 Team Cup, with European Ryder Cup heroes Tommy Fleetwood, Tyrrell Hatton and Viktor Hovland all set to feat"
+      "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
     }
   ]
 }
