@@ -1,50 +1,14 @@
 {
-  "updated": "2026-12-08T20:46:20.357338",
-  "total_articles": 5,
+  "updated": "2026-12-09T01:59:36.293894",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 3,
-    "bbc_sport": 1,
+    "espn_fc": 0,
+    "bbc_sport": 0,
     "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
-    {
-      "id": "af945a345d86",
-      "title": "📈 Ranking every Women's World Cup mascot",
-      "url": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
-      "published_at": "Tue, 8 Dec 2026 15:26:48 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first."
-    },
-    {
-      "id": "f152b0c651c3",
-      "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
-      "url": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
-      "published_at": "Tue, 8 Dec 2026 03:46:45 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "Here's everything you need to know about Friday's draw, from seedings to what U.S. fans should be watching for."
-    },
-    {
-      "id": "75734b82c7e8",
-      "title": "Every eliminated team: What worked and what didn't in 2026, what needs improving in 2027?",
-      "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
-      "published_at": "Tue, 8 Dec 2026 03:36:29 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "After every team is eliminated from postseason contention, we detail the best and worst of their seasons."
-    },
-    {
-      "id": "e98216fa4fb8",
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 08 Dec 2026 16:59:05 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership "
-    },
     {
       "id": "a67fe66eb115",
       "title": "Lowry, Molinari name Ryder Cup heroes in 2027 Team Cup squads",
