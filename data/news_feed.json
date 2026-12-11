@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T08:08:39.013276",
-  "total_articles": 3,
+  "updated": "2026-12-11T15:28:27.679013",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
+    "bbc_sport": 1,
     "sky_sports": 1,
     "goal_com": 0
   },
@@ -13,25 +13,16 @@
       "id": "6691d4d3b111",
       "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 09 Dec 2026 10:24:41 GMT",
+      "published_at": "Fri, 11 Dec 2026 09:31:57 GMT",
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
     },
     {
-      "id": "4180af54c68c",
-      "title": "Six sides discover Women's World Cup play-off fate",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Thu, 10 Dec 2026 15:43:52 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil."
-    },
-    {
-      "id": "97951f139e38",
-      "title": "Sunderland latest: Sadiki injury adds to Le Bris' woes",
-      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published_at": "Wed, 09 Dec 2026 19:50:00 GMT",
+      "id": "d4ec0908f677",
+      "title": "EFL latest: Lankshear set to be out for rest of the year with hamstring injury",
+      "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "published_at": "Fri, 11 Dec 2026 14:30:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
       "summary": ""
