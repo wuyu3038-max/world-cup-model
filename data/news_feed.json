@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T01:53:04.263321",
-  "total_articles": 4,
+  "updated": "2026-12-11T08:08:39.013276",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 2,
-    "sky_sports": 2,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
@@ -35,15 +35,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": ""
-    },
-    {
-      "id": "0f6dd052ab15",
-      "title": "England downplay Gay injury concerns in SA warm-up game",
-      "url": "https://www.skysports.com/cricket/news/12040/13622294/england-sweating-as-emilio-gay-suffers-hand-injury-in-one-sided-warm-up-in-south-africa-against-csa-invitational-xv-in-durban",
-      "published_at": "Thu, 10 Dec 2026 11:53:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "England played down concerns about Emilio Gay after he injured his left hand on the second day of their only warm-up ahead of next week's first Test against South Africa."
     }
   ]
 }
