@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2026-12-10T14:39:10.148401",
+    "last_updated": "2026-12-11T01:53:04.325800",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,5 +780,17 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": []
+  "_news_injury_alerts": [
+    {
+      "title": "England downplay Gay injury concerns in SA warm-up game",
+      "nations": [
+        "England",
+        "South Africa"
+      ],
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/cricket/news/12040/13622294/england-sweating-as-emilio-gay-suffers-hand-injury-in-one-sided-warm-up-in-south-africa-against-csa-invitational-xv-in-durban",
+      "summary": "England played down concerns about Emilio Gay after he injured his left hand on the second day of their only warm-up ahead of next week's first Test against South Africa.",
+      "published": "Thu, 10 Dec 2026 11:53:00 GMT"
+    }
+  ]
 }

@@ -1,12 +1,49 @@
 {
-  "updated": "2026-12-10T14:39:10.101625",
-  "total_articles": 0,
+  "updated": "2026-12-11T01:53:04.263321",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
-    "sky_sports": 0,
+    "bbc_sport": 2,
+    "sky_sports": 2,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "6691d4d3b111",
+      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Wed, 09 Dec 2026 10:24:41 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
+    },
+    {
+      "id": "4180af54c68c",
+      "title": "Six sides discover Women's World Cup play-off fate",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Thu, 10 Dec 2026 15:43:52 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil."
+    },
+    {
+      "id": "97951f139e38",
+      "title": "Sunderland latest: Sadiki injury adds to Le Bris' woes",
+      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published_at": "Wed, 09 Dec 2026 19:50:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    },
+    {
+      "id": "0f6dd052ab15",
+      "title": "England downplay Gay injury concerns in SA warm-up game",
+      "url": "https://www.skysports.com/cricket/news/12040/13622294/england-sweating-as-emilio-gay-suffers-hand-injury-in-one-sided-warm-up-in-south-africa-against-csa-invitational-xv-in-durban",
+      "published_at": "Thu, 10 Dec 2026 11:53:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "England played down concerns about Emilio Gay after he injured his left hand on the second day of their only warm-up ahead of next week's first Test against South Africa."
+    }
+  ]
 }
