@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T08:20:29.443120",
-  "total_articles": 4,
+  "updated": "2026-12-12T14:56:57.347651",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 3,
-    "sky_sports": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -35,15 +35,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix."
-    },
-    {
-      "id": "d0c28dc29592",
-      "title": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA",
-      "url": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
-      "published_at": "Fri, 11 Dec 2026 18:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil."
     }
   ]
 }
