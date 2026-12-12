@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-12T01:49:17.064377",
+  "updated": "2026-12-12T08:20:29.443120",
   "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 2,
+    "bbc_sport": 3,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "a0f626635a29",
+      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sat, 12 Dec 2026 07:33:23 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed. "
+    },
     {
       "id": "080453832d9f",
       "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
@@ -35,15 +44,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": "England have been drawn in Group B with Denmark, Colombia and Morocco for the 2027 Women's World Cup in Brazil."
-    },
-    {
-      "id": "d4ec0908f677",
-      "title": "EFL latest: Lankshear set to be out for rest of the year with hamstring injury",
-      "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "published_at": "Fri, 11 Dec 2026 14:30:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
     }
   ]
 }
