@@ -1,40 +1,12 @@
 {
-  "updated": "2026-12-12T14:56:57.347651",
-  "total_articles": 3,
+  "updated": "2026-12-13T00:27:18.136094",
+  "total_articles": 0,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 3,
+    "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": [
-    {
-      "id": "a0f626635a29",
-      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sat, 12 Dec 2026 07:33:23 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed. "
-    },
-    {
-      "id": "080453832d9f",
-      "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Fri, 11 Dec 2026 17:44:45 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
-    },
-    {
-      "id": "bbfafae3594e",
-      "title": "Fox loses World Cup rights amid Netflix deal reports",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Fri, 11 Dec 2026 21:20:47 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix."
-    }
-  ]
+  "articles": []
 }
