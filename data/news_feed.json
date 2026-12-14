@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-13T13:39:51.558690",
-  "total_articles": 0,
+  "updated": "2026-12-14T00:01:52.993379",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
+    "bbc_sport": 1,
     "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "ddae1b49c001",
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sun, 13 Dec 2026 19:42:44 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
+    }
+  ]
 }
