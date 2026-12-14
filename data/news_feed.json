@@ -1,14 +1,59 @@
 {
-  "updated": "2026-12-14T00:01:52.993379",
-  "total_articles": 1,
+  "updated": "2026-12-14T06:37:37.521405",
+  "total_articles": 6,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
+    "espn_fc": 5,
     "bbc_sport": 1,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "e4bd81cf1ff4",
+      "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
+      "url": "https://www.espn.com/soccer/story/_/id/50771021/italy-spain-17-world-cup",
+      "published_at": "Sun, 13 Dec 2026 22:15:11 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Italy got a rare bit of good news in World Cup play Sunday, beating Spain 3-1 in the final of the annual Under-17 tournament."
+    },
+    {
+      "id": "6cc2398cbe8b",
+      "title": "USWNT gets Women's World Cup 'Group of Destiny,' but it can't take it lightly",
+      "url": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden",
+      "published_at": "Sat, 12 Dec 2026 23:40:02 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The USWNT playing Sweden at a World Cup was inevitable, but with the Republic of Ireland and the Philippines in Group H, it's clear there are no easy games anymore."
+    },
+    {
+      "id": "a6316451d9f1",
+      "title": "How the USWNT stacks up against group stage opponents",
+      "url": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
+      "published_at": "Sat, 12 Dec 2026 23:40:02 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The USWNT's World Cup group is set. If the U.S. wants to win, here are the opponents it must beat this summer."
+    },
+    {
+      "id": "9138ca6bc0ac",
+      "title": "World Cup predictions: Breaking down every group, must-see games",
+      "url": "https://www.espn.com/soccer/story/_/id/50733088/2027-womens-world-cup-draw-group-predictions-analysis",
+      "published_at": "Sun, 13 Dec 2026 03:33:27 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "What are the top matches, and how will it all go down? Our experts look at each group and make predictions."
+    },
+    {
+      "id": "baccc6ca0f2c",
+      "title": "One thing to know about the 29 qualified World Cup teams' tactics",
+      "url": "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
+      "published_at": "Sun, 13 Dec 2026 03:33:27 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "The FIFA Women's World Cup lineup is almost complete as 29 of 32 teams are now confirmed. But what's one thing you need to know about each nation?"
+    },
     {
       "id": "ddae1b49c001",
       "title": "Kane wins BBC Sports Personality of the Year 2026",
