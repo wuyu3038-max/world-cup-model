@@ -1,31 +1,12 @@
 {
-  "updated": "2026-12-15T05:32:49.349112",
-  "total_articles": 2,
+  "updated": "2026-12-15T12:55:09.645446",
+  "total_articles": 0,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 1,
+    "bbc_sport": 0,
+    "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": [
-    {
-      "id": "ddae1b49c001",
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 13 Dec 2026 19:42:44 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
-    },
-    {
-      "id": "be4397d91222",
-      "title": "England pick seamer with shades of Bumrah in ODI squad ",
-      "url": "https://www.skysports.com/cricket/news/12040/13623717/england-odi-cricket-squad-naavya-sharma-brydon-carse-and-dan-lawrence-called-up-for-south-africa-series",
-      "published_at": "Mon, 14 Dec 2026 11:45:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Uncapped Middlesex seamer Naavya Sharma has been named in an 18-man England squad for the three-match ODI series in South Africa in January."
-    }
-  ]
+  "articles": []
 }
