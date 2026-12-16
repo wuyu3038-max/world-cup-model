@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2026-12-16T11:50:22.825545",
+    "last_updated": "2026-12-16T19:04:49.040610",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,16 +780,5 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": [
-    {
-      "title": "Cummins ruled out of second New Zealand Test with shoulder injury",
-      "nations": [
-        "Australia"
-      ],
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/cricket/news/12040/13624275/australia-captain-pat-cummins-ruled-out-of-second-test-against-new-zealand-after-suffering-shoulder-injury",
-      "summary": "Australia captain Pat Cummins will miss the second Test against New Zealand after suffering a rotator cuff muscle strain in his right bowling shoulder. ",
-      "published": "Wed, 16 Dec 2026 06:30:00 GMT"
-    }
-  ]
+  "_news_injury_alerts": []
 }
