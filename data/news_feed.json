@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-16T03:53:10.963411",
-  "total_articles": 0,
+  "updated": "2026-12-16T07:44:35.903532",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 0,
-    "sky_sports": 0,
+    "sky_sports": 1,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "04883e1e79d6",
+      "title": "Cummins ruled out of second New Zealand Test with shoulder injury",
+      "url": "https://www.skysports.com/cricket/news/12040/13624275/australia-captain-pat-cummins-ruled-out-of-second-test-against-new-zealand-after-suffering-shoulder-injury",
+      "published_at": "Wed, 16 Dec 2026 06:30:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Australia captain Pat Cummins will miss the second Test against New Zealand after suffering a rotator cuff muscle strain in his right bowling shoulder. "
+    }
+  ]
 }
