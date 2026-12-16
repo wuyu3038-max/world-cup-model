@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T19:04:48.979552",
-  "total_articles": 2,
+  "updated": "2026-12-16T23:10:28.820631",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -17,15 +17,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
-    },
-    {
-      "id": "14e6b4a360e3",
-      "title": "Liverpool vs Bournemouth team news as Reds change seven LIVE!",
-      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/live/579050",
-      "published_at": "Wed, 16 Dec 2026 09:31:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
     }
   ]
 }
