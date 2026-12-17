@@ -1,14 +1,77 @@
 {
-  "updated": "2026-12-17T06:15:07.291227",
-  "total_articles": 1,
+  "updated": "2026-12-17T15:18:39.355941",
+  "total_articles": 9,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 1,
+    "espn_fc": 5,
+    "bbc_sport": 4,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "ea85b6f9fcad",
+      "title": "Belgium consider legal action over Balogun's World Cup ban reprieve",
+      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "published_at": "Thu, 17 Dec 2026 09:47:28 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Belgium's football association is seeking \"external legal expertise\" as it continues to push for answers from FIFA over the Folarin Balogun case."
+    },
+    {
+      "id": "0f05c9f402f1",
+      "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
+      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+      "published_at": "Thu, 17 Dec 2026 09:47:28 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams."
+    },
+    {
+      "id": "28c6ef33766f",
+      "title": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "published_at": "Thu, 17 Dec 2026 08:19:44 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
+    },
+    {
+      "id": "6aeac3262c9a",
+      "title": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+      "url": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp",
+      "published_at": "Tue, 15 Dec 2026 11:14:57 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "After the death of his father, a midseason World Cup and several coaching changes, Lionel Messi's MVP season demonstrates just how special he is."
+    },
+    {
+      "id": "50a2f7b2e891",
+      "title": "Q&A with MLS commissioner Don Garber: World Cup bump, state of the league, promotion/relegation",
+      "url": "https://www.espn.com/soccer/story/_/id/50752637/mls-commissioner-don-garber-qa",
+      "published_at": "Mon, 14 Dec 2026 19:50:54 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Garber will step down from his role at the end of the year, so ahead of his final MLS Cup in charge, he sits down with ESPN."
+    },
+    {
+      "id": "2c21c08009a4",
+      "title": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Thu, 17 Dec 2026 13:00:10 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil."
+    },
+    {
+      "id": "22fe82ceb50d",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Thu, 17 Dec 2026 11:05:43 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup."
+    },
     {
       "id": "3bdd21a960a6",
       "title": "Fifa to revamp Peace Prize after Trump controversy",
@@ -17,6 +80,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
+    },
+    {
+      "id": "e181ac4b8c4a",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Thu, 17 Dec 2026 08:14:46 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
     }
   ]
 }
