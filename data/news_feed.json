@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T15:18:39.355941",
-  "total_articles": 9,
+  "updated": "2026-12-17T20:41:53.670204",
+  "total_articles": 8,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 5,
-    "bbc_sport": 4,
+    "bbc_sport": 3,
     "sky_sports": 0,
     "goal_com": 0
   },
@@ -13,19 +13,19 @@
       "id": "ea85b6f9fcad",
       "title": "Belgium consider legal action over Balogun's World Cup ban reprieve",
       "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "published_at": "Thu, 17 Dec 2026 09:47:28 EST",
+      "published_at": "Thu, 17 Dec 2026 12:33:02 EST",
       "source": "ESPN FC",
       "language": "en",
-      "summary": "Belgium's football association is seeking \"external legal expertise\" as it continues to push for answers from FIFA over the Folarin Balogun case."
+      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case."
     },
     {
-      "id": "0f05c9f402f1",
-      "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
-      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
-      "published_at": "Thu, 17 Dec 2026 09:47:28 EST",
+      "id": "aef81e1bf4e4",
+      "title": "Fire's Lewandowski wishes he could 'help' Bayern amid injury crisis",
+      "url": "https://www.espn.com/soccer/story/_/id/50810204/chicago-fire-robert-lewandowski-bayern-munich",
+      "published_at": "Thu, 17 Dec 2026 12:33:02 EST",
       "source": "ESPN FC",
       "language": "en",
-      "summary": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams."
+      "summary": "Chicago Fire striker Robert Lewandowski has said he would gladly return to Bayern Munich to help solve their injury crisis."
     },
     {
       "id": "28c6ef33766f",
@@ -80,15 +80,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
-    },
-    {
-      "id": "e181ac4b8c4a",
-      "title": "Le Tissier dreaming of World Cup with England",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Thu, 17 Dec 2026 08:14:46 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
     }
   ]
 }
