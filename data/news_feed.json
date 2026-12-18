@@ -1,85 +1,22 @@
 {
-  "updated": "2026-12-18T15:15:23.436269",
-  "total_articles": 8,
+  "updated": "2026-12-18T20:42:44.444323",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 5,
+    "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 2,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "868de840ad89",
-      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-      "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-      "published_at": "Fri, 18 Dec 2026 06:46:53 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups."
-    },
-    {
-      "id": "ea85b6f9fcad",
-      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "published_at": "Fri, 18 Dec 2026 06:46:54 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case."
-    },
-    {
-      "id": "28c6ef33766f",
-      "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "published_at": "Fri, 18 Dec 2026 06:46:54 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
-    },
-    {
-      "id": "5032ec2dba77",
-      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
-      "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
-      "published_at": "Fri, 18 Dec 2026 03:57:48 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!"
-    },
-    {
-      "id": "50a2f7b2e891",
-      "title": "Q&A with MLS commissioner Don Garber: World Cup bump, state of the league, promotion/relegation",
-      "url": "https://www.espn.com/soccer/story/_/id/50752637/mls-commissioner-don-garber-qa",
-      "published_at": "Fri, 18 Dec 2026 04:00:51 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "Garber will step down from his role at the end of the year, so ahead of his final MLS Cup in charge, he sits down with ESPN."
-    },
-    {
-      "id": "9f7e017440f4",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Thu, 17 Dec 2026 23:09:32 GMT",
+      "id": "c6ea4f241cb5",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "Fri, 18 Dec 2026 20:14:31 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.  "
-    },
-    {
-      "id": "fec263abaf5a",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "url": "https://www.skysports.com/watch/video/13624857/spfl-the-10-best-goals-in-2026",
-      "published_at": "Thu, 17 Dec 2026 12:23:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year."
-    },
-    {
-      "id": "fc3b84425ab0",
-      "title": "Mahomes says Chiefs 'can't be stopped' as he shrugs off injury",
-      "url": "https://www.skysports.com/nfl/news/12040/13625217/patrick-mahomes-not-concerned-by-injury-and-believes-kansas-city-chiefs-have-shown-they-cannot-be-stopped-when-at-their-best",
-      "published_at": "Fri, 18 Dec 2026 09:50:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Patrick Mahomes and his Kansas City Chiefs may not be the same picture of inevitability that fuelled their Super Bowl dynasty, but at their best they still believe they cannot be denied."
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
     }
   ]
 }
