@@ -1,58 +1,22 @@
 {
-  "updated": "2026-12-17T20:41:53.670204",
-  "total_articles": 8,
+  "updated": "2026-12-18T05:40:56.055261",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 5,
+    "espn_fc": 0,
     "bbc_sport": 3,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "ea85b6f9fcad",
-      "title": "Belgium consider legal action over Balogun's World Cup ban reprieve",
-      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "published_at": "Thu, 17 Dec 2026 12:33:02 EST",
-      "source": "ESPN FC",
+      "id": "9f7e017440f4",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Thu, 17 Dec 2026 23:09:32 GMT",
+      "source": "BBC Sport Football",
       "language": "en",
-      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case."
-    },
-    {
-      "id": "aef81e1bf4e4",
-      "title": "Fire's Lewandowski wishes he could 'help' Bayern amid injury crisis",
-      "url": "https://www.espn.com/soccer/story/_/id/50810204/chicago-fire-robert-lewandowski-bayern-munich",
-      "published_at": "Thu, 17 Dec 2026 12:33:02 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "Chicago Fire striker Robert Lewandowski has said he would gladly return to Bayern Munich to help solve their injury crisis."
-    },
-    {
-      "id": "28c6ef33766f",
-      "title": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "published_at": "Thu, 17 Dec 2026 08:19:44 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
-    },
-    {
-      "id": "6aeac3262c9a",
-      "title": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
-      "url": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp",
-      "published_at": "Tue, 15 Dec 2026 11:14:57 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "After the death of his father, a midseason World Cup and several coaching changes, Lionel Messi's MVP season demonstrates just how special he is."
-    },
-    {
-      "id": "50a2f7b2e891",
-      "title": "Q&A with MLS commissioner Don Garber: World Cup bump, state of the league, promotion/relegation",
-      "url": "https://www.espn.com/soccer/story/_/id/50752637/mls-commissioner-don-garber-qa",
-      "published_at": "Mon, 14 Dec 2026 19:50:54 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "Garber will step down from his role at the end of the year, so ahead of his final MLS Cup in charge, he sits down with ESPN."
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.  "
     },
     {
       "id": "2c21c08009a4",
@@ -71,15 +35,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup."
-    },
-    {
-      "id": "3bdd21a960a6",
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 16 Dec 2026 16:06:39 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
     }
   ]
 }
