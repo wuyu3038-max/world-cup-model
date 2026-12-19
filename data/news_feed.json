@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-19T05:30:38.389361",
-  "total_articles": 1,
+  "updated": "2026-12-19T14:30:29.610665",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
+    "espn_fc": 2,
     "bbc_sport": 1,
-    "sky_sports": 0,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "28c6ef33766f",
+      "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "published_at": "Sat, 19 Dec 2026 08:38:27 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
+    },
+    {
+      "id": "5032ec2dba77",
+      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
+      "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
+      "published_at": "Fri, 18 Dec 2026 10:14:08 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!"
+    },
     {
       "id": "c6ea4f241cb5",
       "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
@@ -17,6 +35,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
+    },
+    {
+      "id": "feac1eed8527",
+      "title": "Man City vs Hull City team news as Cherki starts LIVE!",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+      "published_at": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
     }
   ]
 }
