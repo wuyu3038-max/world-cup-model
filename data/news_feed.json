@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-20T14:45:18.313832",
-  "total_articles": 0,
+  "updated": "2026-12-20T20:13:57.430768",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
+    "bbc_sport": 1,
     "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "4a8436793a4e",
+      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Sun, 20 Dec 2026 19:13:16 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury."
+    }
+  ]
 }
