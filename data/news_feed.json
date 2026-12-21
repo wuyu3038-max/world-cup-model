@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T18:08:39.017650",
-  "total_articles": 3,
+  "updated": "2026-12-21T23:11:30.430299",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 3,
+    "espn_fc": 4,
     "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
@@ -13,16 +13,25 @@
       "id": "31f549c66b49",
       "title": "USMNT midfielder Berhalter suffers gruesome finger injury",
       "url": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
-      "published_at": "Mon, 21 Dec 2026 11:56:47 EST",
+      "published_at": "Mon, 21 Dec 2026 17:45:14 EST",
       "source": "ESPN FC",
       "language": "en",
       "summary": "United States men's national team international Sebastian Berhalter suffered a nasty finger injury during Middlesbrough's win against Portsmouth."
     },
     {
+      "id": "d5508dbc7fd8",
+      "title": "FIFA docks Colombian club 24 points for match manipulation",
+      "url": "https://www.espn.com/soccer/story/_/id/50849565/fifa-docks-colombian-club-24-points-match-manipulation",
+      "published_at": "Mon, 21 Dec 2026 17:45:14 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Colombian club Boyacá Chicó was found guilty of match manipulation on Monday, docking the team 24 points across next year's two domestic tournaments."
+    },
+    {
       "id": "b44e00f7b3e6",
       "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
       "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "published_at": "Mon, 21 Dec 2026 11:56:47 EST",
+      "published_at": "Mon, 21 Dec 2026 17:45:15 EST",
       "source": "ESPN FC",
       "language": "en",
       "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
