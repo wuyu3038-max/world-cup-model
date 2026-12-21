@@ -1,22 +1,40 @@
 {
-  "updated": "2026-12-21T05:58:05.434733",
-  "total_articles": 1,
+  "updated": "2026-12-21T18:08:39.017650",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 1,
+    "espn_fc": 3,
+    "bbc_sport": 0,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "4a8436793a4e",
-      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Sun, 20 Dec 2026 19:13:16 GMT",
-      "source": "BBC Sport Football",
+      "id": "31f549c66b49",
+      "title": "USMNT midfielder Berhalter suffers gruesome finger injury",
+      "url": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
+      "published_at": "Mon, 21 Dec 2026 11:56:47 EST",
+      "source": "ESPN FC",
       "language": "en",
-      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury."
+      "summary": "United States men's national team international Sebastian Berhalter suffered a nasty finger injury during Middlesbrough's win against Portsmouth."
+    },
+    {
+      "id": "b44e00f7b3e6",
+      "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
+      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+      "published_at": "Mon, 21 Dec 2026 11:56:47 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
+    },
+    {
+      "id": "aad74e02df8f",
+      "title": "LaLiga 2026-27 midseason awards: Mourinho, Yamal stars of season so far",
+      "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
+      "published_at": "Mon, 21 Dec 2026 10:33:16 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong."
     }
   ]
 }
