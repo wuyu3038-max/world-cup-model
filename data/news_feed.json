@@ -1,32 +1,14 @@
 {
-  "updated": "2026-12-22T16:05:02.218905",
-  "total_articles": 5,
+  "updated": "2026-12-22T21:37:46.719417",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 2,
-    "bbc_sport": 1,
-    "sky_sports": 2,
+    "espn_fc": 0,
+    "bbc_sport": 2,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
-    {
-      "id": "b44e00f7b3e6",
-      "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "published_at": "Tue, 22 Dec 2026 09:33:27 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
-    },
-    {
-      "id": "aad74e02df8f",
-      "title": "LaLiga 2026-27 midseason awards: Mourinho, Yamal stars of season so far",
-      "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
-      "published_at": "Tue, 22 Dec 2026 03:20:52 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong."
-    },
     {
       "id": "76b3e0d900a9",
       "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
@@ -34,7 +16,16 @@
       "published_at": "Tue, 22 Dec 2026 15:33:06 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 20234?"
+      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
+    },
+    {
+      "id": "ef1d3e2f4e32",
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 22 Dec 2026 16:41:08 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso."
     },
     {
       "id": "76ac1e60a063",
@@ -44,15 +35,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": "Australia have bolstered their injury-hit squad ahead of the third Test against New Zealand in Melbourne, although Nathan Lyon has once again been overlooked for a recall."
-    },
-    {
-      "id": "1f8d75ceb2ce",
-      "title": "WATCH and VOTE: Best PL games of 2026",
-      "url": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-      "published_at": "Tue, 22 Dec 2026 14:45:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
     }
   ]
 }
