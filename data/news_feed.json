@@ -1,41 +1,14 @@
 {
-  "updated": "2026-12-23T15:57:18.977381",
-  "total_articles": 4,
+  "updated": "2026-12-23T21:26:09.429515",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 3,
+    "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 0,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
-    {
-      "id": "b44e00f7b3e6",
-      "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "published_at": "Wed, 23 Dec 2026 08:51:13 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
-    },
-    {
-      "id": "83a1ec7a99b8",
-      "title": "Ranking USWNT players: The top 50 Americans in the player pool for the 2027 World Cup",
-      "url": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
-      "published_at": "Wed, 23 Dec 2026 04:06:39 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans."
-    },
-    {
-      "id": "fd412cfa9e20",
-      "title": "Vancouver's glory, Messi MVP and Cavan Sullivan: 2026 MLS season in review",
-      "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps",
-      "published_at": "Wed, 23 Dec 2026 04:30:28 EST",
-      "source": "ESPN FC",
-      "language": "en",
-      "summary": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons."
-    },
     {
       "id": "241d2e6583a7",
       "title": "Sunderland's Brobbey suffers 'significant' injury setback",
@@ -44,6 +17,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action."
+    },
+    {
+      "id": "1f8d75ceb2ce",
+      "title": "VOTE: Best Premier League goal of 2026",
+      "url": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
+      "published_at": "Wed, 23 Dec 2026 16:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
     }
   ]
 }
