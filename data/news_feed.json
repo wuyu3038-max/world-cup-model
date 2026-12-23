@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T21:37:46.719417",
-  "total_articles": 3,
+  "updated": "2026-12-23T06:20:15.804148",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 2,
-    "sky_sports": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -26,15 +26,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso."
-    },
-    {
-      "id": "76ac1e60a063",
-      "title": "Lyon snubbed again despite Australia injury crisis deepening",
-      "url": "https://www.skysports.com/cricket/news/12040/13626721/australia-vs-new-zealand-nathan-lyon-overlooked-again-despite-hosts-injury-crisis-deepening-ahead-of-third-test",
-      "published_at": "Tue, 22 Dec 2026 10:02:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Australia have bolstered their injury-hit squad ahead of the third Test against New Zealand in Melbourne, although Nathan Lyon has once again been overlooked for a recall."
     }
   ]
 }
