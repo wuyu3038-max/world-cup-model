@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-24T15:52:19.064577",
-  "total_articles": 2,
+  "updated": "2026-12-24T21:23:25.982043",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 0,
-    "sky_sports": 2,
+    "sky_sports": 3,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "985c9abfd7d7",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+      "published_at": "Thu, 24 Dec 2026 17:25:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season."
+    },
     {
       "id": "58f6b15d6a92",
       "title": "Who was 2026's biggest sporting superstar?",
