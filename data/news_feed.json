@@ -1,37 +1,28 @@
 {
-  "updated": "2026-12-24T06:29:12.462379",
-  "total_articles": 3,
+  "updated": "2026-12-24T15:52:19.064577",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
+    "bbc_sport": 0,
     "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "241d2e6583a7",
-      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 23 Dec 2026 15:53:52 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action."
-    },
-    {
-      "id": "9a89b892b68c",
-      "title": "The 2026 Formula 1 awards",
-      "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
-      "published_at": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "id": "58f6b15d6a92",
+      "title": "Who was 2026's biggest sporting superstar?",
+      "url": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+      "published_at": "Thu, 24 Dec 2026 12:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes."
+      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026."
     },
     {
-      "id": "1f8d75ceb2ce",
-      "title": "VOTE: Best Premier League goal of 2026",
-      "url": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-      "published_at": "Wed, 23 Dec 2026 16:00:00 GMT",
+      "id": "400b736ddc44",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
       "summary": ""
