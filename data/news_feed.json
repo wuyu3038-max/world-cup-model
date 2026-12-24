@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T21:26:09.429515",
-  "total_articles": 2,
+  "updated": "2026-12-24T06:29:12.462379",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 1,
+    "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
@@ -17,6 +17,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action."
+    },
+    {
+      "id": "9a89b892b68c",
+      "title": "The 2026 Formula 1 awards",
+      "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+      "published_at": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes."
     },
     {
       "id": "1f8d75ceb2ce",
