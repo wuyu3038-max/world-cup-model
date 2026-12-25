@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-25T06:36:49.595941",
-  "total_articles": 4,
+  "updated": "2026-12-25T15:56:00.998908",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
+    "bbc_sport": 1,
     "sky_sports": 4,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "9c628e10fdad",
+      "title": "From non-league to the World Cup - the Semenyo story",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 23 Jun 2026 11:40:47 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Winger Antoine Semenyo's football journey began in the English lower leagues. BBC Sport charts his rise from Bath City to the World Cup."
+    },
     {
       "id": "985c9abfd7d7",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
@@ -37,13 +46,13 @@
       "summary": "Check out the top tries from the 2026 Super League season."
     },
     {
-      "id": "400b736ddc44",
-      "title": "WATCH: 25 moments from 2026 you need to see again",
-      "url": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
-      "published_at": "Thu, 24 Dec 2026 15:00:00 GMT",
+      "id": "9b4a1186d379",
+      "title": "The stories that defined sport in 2026 ",
+      "url": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": ""
+      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports lo"
     }
   ]
 }
