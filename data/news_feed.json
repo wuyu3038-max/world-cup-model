@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T21:23:25.982043",
-  "total_articles": 3,
+  "updated": "2026-12-25T06:36:49.595941",
+  "total_articles": 4,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 0,
-    "sky_sports": 3,
+    "sky_sports": 4,
     "goal_com": 0
   },
   "articles": [
@@ -26,6 +26,15 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026."
+    },
+    {
+      "id": "81f25a54adb9",
+      "title": "Best tries from the 2026 Super League season! ",
+      "url": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
+      "published_at": "Fri, 25 Dec 2026 06:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Check out the top tries from the 2026 Super League season."
     },
     {
       "id": "400b736ddc44",
