@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:25:49.510905",
+  "updated": "2026-12-26T06:20:20.128036",
   "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
@@ -19,6 +19,24 @@
       "summary": "Winger Antoine Semenyo's football journey began in the English lower leagues. BBC Sport charts his rise from Bath City to the World Cup."
     },
     {
+      "id": "dbb6d4358ae7",
+      "title": "'Put that in the highlights reel!' - The BIGGEST hits from the 2026 Super League season!",
+      "url": "https://www.skysports.com/watch/video/13613546/super-league-the-biggest-hits-from-the-2026-season",
+      "published_at": "Sat, 26 Dec 2026 06:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Check out the biggest hits from this year's Super League season."
+    },
+    {
+      "id": "5f22b517e9b0",
+      "title": "2026 NFL playoff standings: Bears secure playoff berth ",
+      "url": "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california",
+      "published_at": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "Which teams are on course to reach the 2026 NFL playoffs? We look at the standings on the road to Super Bowl LXI in Inglewood, California..."
+    },
+    {
       "id": "985c9abfd7d7",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
@@ -35,24 +53,6 @@
       "source": "Sky Sports Football",
       "language": "en",
       "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026."
-    },
-    {
-      "id": "81f25a54adb9",
-      "title": "Best tries from the 2026 Super League season! ",
-      "url": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
-      "published_at": "Fri, 25 Dec 2026 06:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Check out the top tries from the 2026 Super League season."
-    },
-    {
-      "id": "9b4a1186d379",
-      "title": "The stories that defined sport in 2026 ",
-      "url": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports lo"
     }
   ]
 }
