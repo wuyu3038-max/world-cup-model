@@ -1,58 +1,12 @@
 {
-  "updated": "2026-12-26T06:20:20.128036",
-  "total_articles": 5,
+  "updated": "2026-12-26T15:09:44.744916",
+  "total_articles": 0,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 4,
+    "bbc_sport": 0,
+    "sky_sports": 0,
     "goal_com": 0
   },
-  "articles": [
-    {
-      "id": "9c628e10fdad",
-      "title": "From non-league to the World Cup - the Semenyo story",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 23 Jun 2026 11:40:47 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Winger Antoine Semenyo's football journey began in the English lower leagues. BBC Sport charts his rise from Bath City to the World Cup."
-    },
-    {
-      "id": "dbb6d4358ae7",
-      "title": "'Put that in the highlights reel!' - The BIGGEST hits from the 2026 Super League season!",
-      "url": "https://www.skysports.com/watch/video/13613546/super-league-the-biggest-hits-from-the-2026-season",
-      "published_at": "Sat, 26 Dec 2026 06:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Check out the biggest hits from this year's Super League season."
-    },
-    {
-      "id": "5f22b517e9b0",
-      "title": "2026 NFL playoff standings: Bears secure playoff berth ",
-      "url": "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california",
-      "published_at": "Tue, 22 Dec 2026 06:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Which teams are on course to reach the 2026 NFL playoffs? We look at the standings on the road to Super Bowl LXI in Inglewood, California..."
-    },
-    {
-      "id": "985c9abfd7d7",
-      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
-      "published_at": "Thu, 24 Dec 2026 17:25:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season."
-    },
-    {
-      "id": "58f6b15d6a92",
-      "title": "Who was 2026's biggest sporting superstar?",
-      "url": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
-      "published_at": "Thu, 24 Dec 2026 12:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026."
-    }
-  ]
+  "articles": []
 }
