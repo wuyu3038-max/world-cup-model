@@ -1,14 +1,59 @@
 {
-  "updated": "2026-12-27T06:09:08.173088",
-  "total_articles": 1,
+  "updated": "2026-12-27T15:35:06.022913",
+  "total_articles": 6,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
+    "espn_fc": 5,
     "bbc_sport": 1,
     "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "83a1ec7a99b8",
+      "title": "🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
+      "published_at": "Sun, 27 Dec 2026 05:50:53 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans."
+    },
+    {
+      "id": "9d29c470a6db",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "published_at": "Sun, 27 Dec 2026 04:43:35 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+    },
+    {
+      "id": "28c6ef33766f",
+      "title": "Rating 2026's ugliest Christmas sweaters from top soccer teams",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "published_at": "Sat, 26 Dec 2026 03:40:01 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
+    },
+    {
+      "id": "e938f9e7c5d7",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "published_at": "Sun, 27 Dec 2026 05:09:30 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas."
+    },
+    {
+      "id": "b44e00f7b3e6",
+      "title": "The 50 best women's soccer players in the world for 2026, ranked!",
+      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+      "published_at": "Fri, 25 Dec 2026 03:37:17 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
+    },
     {
       "id": "ab8a666038e1",
       "title": "Is the injury time out law flawed?",
