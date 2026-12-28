@@ -1,12 +1,67 @@
 {
-  "updated": "2026-12-28T07:05:14.148963",
-  "total_articles": 0,
+  "updated": "2026-12-28T19:21:53.956939",
+  "total_articles": 6,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 0,
-    "sky_sports": 0,
+    "espn_fc": 3,
+    "bbc_sport": 1,
+    "sky_sports": 2,
     "goal_com": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "efd68aaa67ea",
+      "title": "De Zerbi: Marmoush back in Tottenham squad against Brighton",
+      "url": "https://www.espn.com/soccer/story/_/id/50901115/omar-marmoush-tottenham-squad-brighton-de-zerbi",
+      "published_at": "Mon, 28 Dec 2026 12:52:21 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Tottenham boss Roberto De Zerbi has confirmed Omar Marmoush will return for Tuesday's visit of Brighton."
+    },
+    {
+      "id": "83a1ec7a99b8",
+      "title": "🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
+      "published_at": "Mon, 28 Dec 2026 12:52:21 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans."
+    },
+    {
+      "id": "9d29c470a6db",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "published_at": "Sun, 27 Dec 2026 04:43:35 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+    },
+    {
+      "id": "5533c923fd6a",
+      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Mon, 28 Dec 2026 10:48:42 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football."
+    },
+    {
+      "id": "b251702534bf",
+      "title": "Should players be sent off for feigning injury?",
+      "url": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "published_at": "Mon, 28 Dec 2026 17:48:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?"
+    },
+    {
+      "id": "937331f520d2",
+      "title": "The most eye-catching sports images of 2026",
+      "url": "https://www.skysports.com/football/story-telling/12040/13628055/the-most-eye-catching-sports-images-of-2026",
+      "published_at": "Mon, 28 Dec 2026 13:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    }
+  ]
 }
