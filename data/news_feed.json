@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T16:43:48.410945",
-  "total_articles": 7,
+  "updated": "2026-12-29T22:18:22.570824",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 3,
-    "sky_sports": 4,
+    "bbc_sport": 2,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
@@ -28,49 +28,13 @@
       "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football."
     },
     {
-      "id": "2b9806351cbd",
-      "title": "EFL preview: Goodbye or good riddance to 2026?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 28 Dec 2026 19:25:13 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026."
-    },
-    {
-      "id": "324728244e0a",
-      "title": "Wrexham vs Blackburn team news LIVE!",
-      "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
-      "published_at": "Tue, 29 Dec 2026 16:30:00 GMT",
+      "id": "dd2b4a216c8b",
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+      "published_at": "Tue, 29 Dec 2026 21:45:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "55fb76199f29",
-      "title": "Coventry latest: Lampard aiming to address squad balance in January",
-      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published_at": "Wed, 23 Dec 2026 15:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "5dbaf755c086",
-      "title": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
-      "url": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
-      "published_at": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
-    },
-    {
-      "id": "e306282f1a85",
-      "title": "Chelsea latest: Joao Pedro avoids serious knee injury ",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "published_at": "Tue, 29 Dec 2026 12:19:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": ""
+      "summary": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0."
     }
   ]
 }
