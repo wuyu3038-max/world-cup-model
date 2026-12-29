@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-29T07:29:31.407154",
-  "total_articles": 3,
+  "updated": "2026-12-29T16:43:48.410945",
+  "total_articles": 7,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 1,
+    "bbc_sport": 3,
+    "sky_sports": 4,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "9350e0715bda",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 29 Dec 2026 14:00:33 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition"
+    },
     {
       "id": "5533c923fd6a",
       "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
@@ -28,13 +37,40 @@
       "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026."
     },
     {
-      "id": "b251702534bf",
-      "title": "Should players be sent off for feigning injury?",
-      "url": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-      "published_at": "Mon, 28 Dec 2026 17:48:00 GMT",
+      "id": "324728244e0a",
+      "title": "Wrexham vs Blackburn team news LIVE!",
+      "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
+      "published_at": "Tue, 29 Dec 2026 16:30:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?"
+      "summary": ""
+    },
+    {
+      "id": "55fb76199f29",
+      "title": "Coventry latest: Lampard aiming to address squad balance in January",
+      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "published_at": "Wed, 23 Dec 2026 15:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    },
+    {
+      "id": "5dbaf755c086",
+      "title": "Balogun controversy had negative impact on USA's World Cup, admits Pochettino",
+      "url": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
+      "published_at": "Tue, 29 Dec 2026 14:00:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
+    },
+    {
+      "id": "e306282f1a85",
+      "title": "Chelsea latest: Joao Pedro avoids serious knee injury ",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published_at": "Tue, 29 Dec 2026 12:19:00 GMT",
+      "source": "Sky Sports Football",
+      "language": "en",
+      "summary": ""
     }
   ]
 }
