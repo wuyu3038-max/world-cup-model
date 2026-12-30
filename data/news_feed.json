@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-30T06:55:35.030758",
+  "updated": "2026-12-30T16:26:42.415233",
   "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 1,
+    "bbc_sport": 2,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "a03a72611939",
-      "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
-      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 29 Dec 2026 17:30:56 GMT",
+      "id": "acb4c9a497dd",
+      "title": "Quiz: How well do you remember the Championship in 2026?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Wed, 30 Dec 2026 12:18:13 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks? "
+      "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
     },
     {
-      "id": "dd2b4a216c8b",
-      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
-      "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
-      "published_at": "Tue, 29 Dec 2026 21:45:00 GMT",
-      "source": "Sky Sports Football",
+      "id": "2d96011c5825",
+      "title": "Fifa said NI players needed British passport in 2006",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Wed, 30 Dec 2026 10:31:39 GMT",
+      "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0."
+      "summary": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006."
     }
   ]
 }
