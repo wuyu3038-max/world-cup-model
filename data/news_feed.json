@@ -1,31 +1,22 @@
 {
-  "updated": "2026-12-29T22:18:22.570824",
-  "total_articles": 3,
+  "updated": "2026-12-30T06:55:35.030758",
+  "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
+    "bbc_sport": 1,
     "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "9350e0715bda",
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "Tue, 29 Dec 2026 14:00:33 GMT",
+      "id": "a03a72611939",
+      "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "Tue, 29 Dec 2026 17:30:56 GMT",
       "source": "BBC Sport Football",
       "language": "en",
-      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition"
-    },
-    {
-      "id": "5533c923fd6a",
-      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Mon, 28 Dec 2026 10:48:42 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football."
+      "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks? "
     },
     {
       "id": "dd2b4a216c8b",
