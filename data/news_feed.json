@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T16:26:42.415233",
-  "total_articles": 2,
+  "updated": "2026-12-30T22:18:35.792926",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
+    "bbc_sport": 3,
     "sky_sports": 0,
     "goal_com": 0
   },
@@ -17,6 +17,15 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
+    },
+    {
+      "id": "aabaa2295ff4",
+      "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
+      "published_at": "Wed, 30 Dec 2026 16:07:00 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "What was the greatest EFL story of the year?"
     },
     {
       "id": "2d96011c5825",
