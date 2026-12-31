@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T16:40:14.737379",
+  "updated": "2026-12-31T22:02:24.525753",
   "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 2,
-    "sky_sports": 0,
+    "bbc_sport": 1,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
@@ -19,13 +19,13 @@
       "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months."
     },
     {
-      "id": "c9cd7e1ffb81",
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 30 Dec 2026 23:56:42 GMT",
-      "source": "BBC Sport Football",
+      "id": "46e0a6e0ccfa",
+      "title": "Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312",
+      "url": "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park",
+      "published_at": "Thu, 31 Dec 2026 16:30:00 GMT",
+      "source": "Sky Sports Football",
       "language": "en",
-      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
+      "summary": "Billy Loughnane signed off a remarkable 2026 with a stunning five-timer at Lingfield, taking his tally to 312 winners for the calendar year and prompting glowing tributes from the team behind his extr"
     }
   ]
 }
