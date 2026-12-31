@@ -1,14 +1,41 @@
 {
-  "updated": "2026-12-30T22:18:35.792926",
-  "total_articles": 3,
+  "updated": "2026-12-31T06:58:04.830364",
+  "total_articles": 5,
   "source_counts": {
     "dongqiudi": 0,
-    "espn_fc": 0,
-    "bbc_sport": 3,
-    "sky_sports": 0,
+    "espn_fc": 2,
+    "bbc_sport": 2,
+    "sky_sports": 1,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "b0db90ca77b2",
+      "title": "Ranked: All 35 national teams that can win the 2027 Women's World Cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win",
+      "published_at": "Wed, 30 Dec 2026 08:03:13 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "There are 35 national teams that can still win the 2027 Women's World Cup. We rank them all!"
+    },
+    {
+      "id": "9d29c470a6db",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "published_at": "Wed, 30 Dec 2026 03:07:47 EST",
+      "source": "ESPN FC",
+      "language": "en",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career."
+    },
+    {
+      "id": "c9cd7e1ffb81",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "Wed, 30 Dec 2026 23:56:42 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
+    },
     {
       "id": "acb4c9a497dd",
       "title": "Quiz: How well do you remember the Championship in 2026?",
@@ -19,22 +46,13 @@
       "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
     },
     {
-      "id": "aabaa2295ff4",
-      "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 30 Dec 2026 16:07:00 GMT",
-      "source": "BBC Sport Football",
+      "id": "9cd66cd5eb7a",
+      "title": " What a way to end 2026! Joyce beats Chisnall in Ally Pally THRILLER!",
+      "url": "https://www.skysports.com/watch/video/13628806/what-a-way-to-end-2026-ryan-joyce-beats-dave-chisnall-in-ally-pally-thriller",
+      "published_at": "Wed, 30 Dec 2026 23:52:00 GMT",
+      "source": "Sky Sports Football",
       "language": "en",
-      "summary": "What was the greatest EFL story of the year?"
-    },
-    {
-      "id": "2d96011c5825",
-      "title": "Fifa said NI players needed British passport in 2006",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Wed, 30 Dec 2026 10:31:39 GMT",
-      "source": "BBC Sport Football",
-      "language": "en",
-      "summary": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006."
+      "summary": "Highlights of Ryan Joyce against Dave Chisnall in a thriller at Ally Pally!"
     }
   ]
 }
