@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T22:02:23.537712",
+  "updated": "2027-01-01T07:22:24.628456",
   "source": "simulated_from_bookmaker_odds",
   "betfair_index": {
     "total_matched": 100000.0,
     "market_type": "WORLD_CUP_WINNER",
-    "timestamp": "2026-12-31T22:02:23.537696",
+    "timestamp": "2027-01-01T07:22:24.628443",
     "runners": {
       "Spain": {
         "betfair_index": 0.1486,
