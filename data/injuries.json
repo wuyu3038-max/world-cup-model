@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "2026 World Cup — Player Injuries & Availability Tracker",
-    "last_updated": "2027-01-01T16:53:01.580489",
+    "last_updated": "2027-01-01T22:23:43.664091",
     "sources": [
       "ESPN",
       "BBC Sport",
@@ -780,5 +780,16 @@
       "moderate_out": []
     }
   },
-  "_news_injury_alerts": []
+  "_news_injury_alerts": [
+    {
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "nations": [
+        "Brazil"
+      ],
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month. ",
+      "published": "Fri, 01 Jan 2027 19:08:26 GMT"
+    }
+  ]
 }

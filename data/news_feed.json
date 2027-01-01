@@ -1,14 +1,23 @@
 {
-  "updated": "2027-01-01T16:53:01.541200",
-  "total_articles": 2,
+  "updated": "2027-01-01T22:23:43.622541",
+  "total_articles": 3,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 0,
+    "bbc_sport": 1,
     "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
+    {
+      "id": "2c8cc7aab7f8",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "published_at": "Fri, 01 Jan 2027 19:08:26 GMT",
+      "source": "BBC Sport Football",
+      "language": "en",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month. "
+    },
     {
       "id": "b37e2422458a",
       "title": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
@@ -19,13 +28,13 @@
       "summary": "England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia."
     },
     {
-      "id": "46e0a6e0ccfa",
-      "title": "Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312",
-      "url": "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park",
-      "published_at": "Thu, 31 Dec 2026 16:30:00 GMT",
+      "id": "ac5136dc16ae",
+      "title": "Burnley match 2026 home win total with New Year's Day fightback",
+      "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+      "published_at": "Fri, 01 Jan 2027 19:20:00 GMT",
       "source": "Sky Sports Football",
       "language": "en",
-      "summary": "Billy Loughnane signed off a remarkable 2026 with a stunning five-timer at Lingfield, taking his tally to 312 winners for the calendar year and prompting glowing tributes from the team behind his extr"
+      "summary": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2."
     }
   ]
 }
