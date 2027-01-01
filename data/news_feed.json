@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-31T22:02:24.525753",
+  "updated": "2027-01-01T16:53:01.541200",
   "total_articles": 2,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
-    "bbc_sport": 1,
-    "sky_sports": 1,
+    "bbc_sport": 0,
+    "sky_sports": 2,
     "goal_com": 0
   },
   "articles": [
     {
-      "id": "9efb461268c1",
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "Thu, 31 Dec 2026 07:56:20 GMT",
-      "source": "BBC Sport Football",
+      "id": "b37e2422458a",
+      "title": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup",
+      "published_at": "Fri, 01 Jan 2027 10:50:00 GMT",
+      "source": "Sky Sports Football",
       "language": "en",
-      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months."
+      "summary": "England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia."
     },
     {
       "id": "46e0a6e0ccfa",
