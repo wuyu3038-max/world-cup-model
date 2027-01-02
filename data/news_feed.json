@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-02T06:52:43.183240",
-  "total_articles": 2,
+  "updated": "2027-01-02T15:41:58.588565",
+  "total_articles": 1,
   "source_counts": {
     "dongqiudi": 0,
     "espn_fc": 0,
     "bbc_sport": 1,
-    "sky_sports": 1,
+    "sky_sports": 0,
     "goal_com": 0
   },
   "articles": [
@@ -17,15 +17,6 @@
       "source": "BBC Sport Football",
       "language": "en",
       "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month. "
-    },
-    {
-      "id": "b37e2422458a",
-      "title": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup",
-      "published_at": "Fri, 01 Jan 2027 10:50:00 GMT",
-      "source": "Sky Sports Football",
-      "language": "en",
-      "summary": "England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia."
     }
   ]
 }
